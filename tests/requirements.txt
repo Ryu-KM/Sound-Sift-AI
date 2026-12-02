@@ -1,0 +1,2 @@
+# Test-only dependencies (install on top of the root requirements.txt)
+pytest==8.3.4
